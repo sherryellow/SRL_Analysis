@@ -131,7 +131,7 @@ def main():
     run_icc_custom(df, "StreetLight", "SL_RaterA_Total", "SL_RaterB_Total")
     run_icc_custom(df, "TrashCan", "TC_RaterA_Total", "TC_RaterB_Total")
 
-    log(f"🎉 分析完成！所有結果已儲存至 '{RESULTS_DIR}' 資料夾。")
+    log(f"數據分析完成！所有結果已儲存至 '{RESULTS_DIR}' 資料夾!")
 
 if __name__ == "__main__":
     main()
