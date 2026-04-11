@@ -73,7 +73,7 @@ python analysis.py
 ```
 
 
-## 📜 Run
+## 📜 Run(執行程式)
 Place your Excel file in the repo root (default: `data_all.xlsx`) and run:
 
 ```bash
