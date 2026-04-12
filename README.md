@@ -63,13 +63,8 @@ python -m venv .venv
 pip install -U pip
 pip install -r requirements.txt
 
----
-## Run
-
-Place your Excel file in the repo root (default: `data_all.xlsx`) and run:
-
 ```bash
-python analysis.py
+
 ```
 
 
